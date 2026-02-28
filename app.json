@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "Clima Sertão",
+    "slug": "clima-sertao",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0a0e1a"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.climasertao.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Necessário para registrar a localização ao finalizar serviços.",
+        "NSLocationAlwaysUsageDescription": "Necessário para registrar a localização ao finalizar serviços.",
+        "NSCameraUsageDescription": "Necessário para tirar fotos dos serviços realizados.",
+        "NSPhotoLibraryUsageDescription": "Necessário para anexar fotos dos serviços."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0a0e1a"
+      },
+      "package": "com.climasertao.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-location",
+      "expo-image-picker"
+    ]
+  }
+}
